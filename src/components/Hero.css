@@ -1,0 +1,73 @@
+.hero{
+    text-align: center;
+    padding: 40px;
+
+    background-color:rgb(45, 3, 5);
+    color: white;
+}
+
+.hero-title{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+   
+}
+
+.hero-description{
+    font-family: 'Times New Roman', Times, serif;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.hero-subtitle{
+    font-family: 'Times New Roman', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.buttons{
+    margin: 15px ;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    background-color: #560707;
+    color: white;
+
+    transition: 0.5s;
+}
+button:hover{
+    background-color: #ff0000;
+    transform: scale(1.05);
+}
+
+/*Responsive Hero*/
+@media (max-width: 768px){
+
+    .hero{
+        padding: 20px;
+    }
+
+    .hero-title{
+        font-size: 28px;
+    }
+
+    .hero-description{
+        font-size: 14px;
+    }
+
+    .hero-subtitle{
+        font-size: 18px;
+    }
+
+    button{
+        width: 80%;
+        margin: 5px 0;
+    }
+
+}

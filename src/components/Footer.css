@@ -1,0 +1,26 @@
+.footer{
+    background-color: #000000;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 20px;
+}
+.footer-title{
+    font-size: 18px;
+    
+}
+/*Responsive Footer*/
+@media (max-width: 768px){
+
+    .footer{
+        padding: 20px;
+    }
+
+    .footer-title{
+        font-size: 20px;
+    }
+
+}
